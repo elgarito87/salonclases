@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Fracciones",
+    "prompt": "¿Cómo explicarías qué es 1/2 en una receta de cocina?",
+    "difficulty": 0.4
+  },
+  {
+    "title": "Ciclo del agua",
+    "prompt": "Describe en tus palabras cómo se forma la lluvia.",
+    "difficulty": 0.5
+  },
+  {
+    "title": "Historia",
+    "prompt": "¿Por qué fue importante la independencia en tu país?",
+    "difficulty": 0.6
+  }
+]
