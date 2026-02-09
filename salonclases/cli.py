@@ -24,6 +24,23 @@ def load_lessons(path: Path) -> List[Lesson]:
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Simulación de salón de clases.")
     parser.add_argument(
+        "--soccer",
+        action="store_true",
+        help="Inicia el juego de tiros al arco con ecuaciones cuadráticas.",
+    )
+    parser.add_argument(
+        "--rounds",
+        type=int,
+        default=3,
+        help="Número de tiros en el juego de fútbol.",
+    )
+    parser.add_argument(
+        "--seed",
+        type=int,
+        default=None,
+        help="Semilla para reproducir los tiros del juego de fútbol.",
+    )
+    parser.add_argument(
         "--students",
         nargs="+",
         default=["Ana", "Luis", "María"],
@@ -50,6 +67,11 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
+    if args.soccer:
+        from salonclases.soccer_game import run_soccer_game
+
+        run_soccer_game(rounds=args.rounds, seed=args.seed)
+        return 0
     lessons_path = Path(args.lessons)
     if not lessons_path.exists():
         print(f"No se encontró el archivo de lecciones: {lessons_path}", file=sys.stderr)
