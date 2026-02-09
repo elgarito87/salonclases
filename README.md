@@ -21,6 +21,20 @@ Ejecuta la simulación con la estrategia heurística:
 python -m salonclases.cli
 ```
 
+### Juego de tiros al arco
+
+Lanza un mini juego para practicar ecuaciones cuadráticas y simular tiros al arco:
+
+```bash
+python -m salonclases.cli --soccer --rounds 3
+```
+
+Puedes fijar una semilla para repetir los mismos tiros:
+
+```bash
+python -m salonclases.cli --soccer --rounds 3 --seed 42
+```
+
 Usa OpenRouter (requiere una API key):
 
 ```bash
